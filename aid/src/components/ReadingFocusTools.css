@@ -1,0 +1,107 @@
+.focus-tools-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 14px 20px;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+.tools-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.tool-label {
+  font-weight: bold;
+  font-size: 0.95rem;
+  color: #334155;
+}
+
+.tint-buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tint-btn {
+  border: 2px solid #cbd5e1;
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.tint-btn:hover {
+  transform: translateY(-1px);
+}
+
+.tint-btn.active {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+.ruler-toggle-btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.2s;
+}
+
+.ruler-toggle-btn.off {
+  background-color: #e2e8f0;
+  color: #1e293b;
+}
+
+.ruler-toggle-btn.on {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.ruler-height-slider {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: #475569;
+}
+
+/* --- READING RULER OVERLAY --- */
+.ruler-mask {
+  position: fixed;
+  left: 0;
+  right: 0;
+  background-color: rgba(15, 23, 42, 0.45); /* Soft dimming mask */
+  pointer-events: none; /* Let clicks pass through to text */
+  z-index: 9998;
+}
+
+.top-mask {
+  top: 0;
+}
+
+.bottom-mask {
+  bottom: 0;
+}
+
+.ruler-highlight-strip {
+  position: fixed;
+  left: 0;
+  right: 0;
+  border-top: 2px solid #f59e0b;
+  border-bottom: 2px solid #f59e0b;
+  background-color: rgba(254, 240, 138, 0.15); /* Light yellow focal line */
+  pointer-events: none;
+  z-index: 9999;
+}

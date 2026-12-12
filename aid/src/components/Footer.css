@@ -1,0 +1,166 @@
+.custom-footer {
+  background-color: #171721; /* Matches the dark background in the image */
+  color: #a0a0b0;
+  padding: 60px 20px 40px;
+  font-family: 'Arial', sans-serif;
+  border-top: 1px solid #2a2a36;
+  margin-top: auto;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 40px;
+}
+
+.footer-logo {
+  color: #ff6b35; /* Orange branding */
+  font-size: 24px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.footer-description {
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  color: #d1d1db;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icons a {
+  color: #a0a0b0;
+  text-decoration: none;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #ff6b35;
+}
+
+.footer-heading {
+  color: #ffffff;
+  font-size: 18px;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 15px;
+}
+
+.footer-links a {
+  color: #d1d1db;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+}
+
+.highlight-link {
+  color: #9d4edd !important; /* Purple highlight for Franchise */
+  font-weight: 600;
+}
+
+.contact-info {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 30px 0;
+}
+
+.contact-info li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: #d1d1db;
+}
+
+.contact-icon {
+  color: #ff6b35;
+}
+
+.online-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background-color: #25d366;
+  border-radius: 50%;
+  margin-left: 5px;
+}
+
+/* App Store Buttons */
+.app-buttons {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+
+.app-store-btn {
+  background-color: transparent;
+  border: 1px solid #3a3a48;
+  border-radius: 6px;
+  color: white;
+  padding: 8px 15px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 100%;
+  max-width: 180px;
+}
+
+.app-store-btn:hover {
+  background-color: #2a2a36;
+}
+
+.btn-icon {
+  font-size: 20px;
+}
+
+.btn-text {
+  text-align: left;
+}
+
+.btn-text small {
+  display: block;
+  font-size: 10px;
+  color: #a0a0b0;
+}
+
+.btn-text strong {
+  display: block;
+  font-size: 14px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}
